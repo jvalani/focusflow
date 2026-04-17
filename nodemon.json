@@ -1,0 +1,6 @@
+{
+  "watch": ["index.html", "src", "public", "vite.config.ts"],
+  "ext": "html,ts,vue,css,svg,json",
+  "ignore": ["dist", "node_modules"],
+  "exec": "vite --host 0.0.0.0"
+}
